@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@playwright/mcp": "^0.0.70"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  }
+}

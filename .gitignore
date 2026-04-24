@@ -1,0 +1,69 @@
+# 📦 Node modules
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 🔐 Env files
+
+.env
+.env.*
+!.env.example
+
+# 🧪 Playwright
+
+playwright-report/
+test-results/
+blob-report/
+report/
+playwright/.cache/
+
+# 📸 Screenshots / videos / traces
+
+test-results/
+*.zip
+*.trace
+*.png
+*.webm
+
+# ⚙️ Build / output
+
+dist/
+build/
+out/
+
+# 🧠 IDE / Editor
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 🪟 OS files
+
+.DS_Store
+Thumbs.db
+
+# 🧾 Logs
+
+logs/
+*.log
+
+# 🧪 Coverage
+
+coverage/
+
+# 🔄 Cache
+
+.cache/
+.temp/
+
+# 🔑 MCP / agents (opcional si no quieres subirlos)
+
+# .github/agents/
+
+# 📁 Misc
+
+*.local
